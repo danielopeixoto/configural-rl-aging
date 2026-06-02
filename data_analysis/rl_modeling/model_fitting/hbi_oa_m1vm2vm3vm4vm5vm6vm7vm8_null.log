@@ -1,0 +1,138 @@
+cbm_hbi_hbi                                       17-Feb-2026 14:08:33
+Running hierarchical bayesian inference (HBI)- null mode...
+
+HBI has been initialized according to
+	lap_m1_oa.mat [for model 1]
+	lap_m2_oa.mat [for model 2]
+	lap_m3_oa.mat [for model 3]
+	lap_m4_oa.mat [for model 4]
+	lap_m5_oa.mat [for model 5]
+	lap_m6_oa.mat [for model 6]
+	lap_m7_oa.mat [for model 7]
+	lap_m8_oa.mat [for model 8]
+ 
+Number of samples: 196
+Number of models: 8
+======================================================================
+Iteration 01
+Iteration 02
+                                                           dL:  215.58
+                                                           dx:    0.16
+Iteration 03
+                                                           dL:   51.78
+                                                           dx:    0.10
+Iteration 04
+                                                           dL:   26.66
+                                                           dx:    0.08
+Iteration 05
+                                                           dL:   21.01
+                                                           dx:    0.08
+Iteration 06
+                                                           dL:   12.63
+                                                           dx:    0.06
+Iteration 07
+                                                           dL:   11.69
+                                                           dx:    0.07
+Iteration 08
+                                                           dL:    9.42
+                                                           dx:    0.05
+Iteration 09
+                                                           dL:    8.39
+                                                           dx:    0.05
+Iteration 10
+                                                           dL:    4.81
+                                                           dx:    0.04
+Iteration 11
+                                                           dL:    4.17
+                                                           dx:    0.03
+Iteration 12
+                                                           dL:    2.97
+                                                           dx:    0.02
+Iteration 13
+                                                           dL:    2.92
+                                                           dx:    0.02
+Iteration 14
+                                                           dL:    1.50
+                                                           dx:    0.01
+Iteration 15
+                                                           dL:    1.51
+                                                           dx:    0.01
+Iteration 16
+                                                           dL:    0.97
+                                                           dx:    0.01
+Iteration 17
+                                                           dL:    1.33
+                                                           dx:    0.01
+Iteration 18
+                                                           dL:    1.55
+                                                           dx:    0.01
+Iteration 19
+                                                           dL:    1.32
+                                                           dx:    0.01
+Iteration 20
+                                                           dL:    1.43
+                                                           dx:    0.01
+Iteration 21
+                                                           dL:   -0.50
+                                                           dx:    0.01
+Iteration 22
+                                                           dL:    0.63
+                                                           dx:    0.01
+Iteration 23
+                                                           dL:    0.35
+                                                           dx:    0.01
+Iteration 24
+                                                           dL:    0.63
+                                                           dx:    0.01
+Iteration 25
+                                                           dL:    0.04
+                                                           dx:    0.02
+Iteration 26
+                                                           dL:    0.18
+                                                           dx:    0.02
+Iteration 27
+                                                           dL:    0.65
+                                                           dx:    0.02
+Iteration 28
+                                                           dL:    0.21
+                                                           dx:    0.02
+Iteration 29
+                                                           dL:   -0.00
+                                                           dx:    0.01
+Iteration 30
+                                                           dL:    0.07
+                                                           dx:    0.02
+Iteration 31
+                                                           dL:    0.44
+                                                           dx:    0.02
+Iteration 32
+                                                           dL:    0.48
+                                                           dx:    0.02
+Iteration 33
+                                                           dL:    2.03
+                                                           dx:    0.02
+Iteration 34
+                                                           dL:   -0.56
+                                                           dx:    0.02
+Iteration 35
+                                                           dL:    1.07
+                                                           dx:    0.02
+Iteration 36
+                                                           dL:    0.12
+                                                           dx:    0.01
+Iteration 37
+                                                           dL:   -0.13
+                                                           dx:    0.01
+Iteration 38
+                                                           dL:    1.30
+                                                           dx:    0.02
+Iteration 39
+                                                           dL:    0.90
+                                                           dx:    0.02
+Iteration 40
+                                                           dL:    0.14
+                                                           dx:    0.01
+Iteration 41
+                                                           dL:    0.68
+                                                           dx:    0.01
+                                                          Converged :]

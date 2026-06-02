@@ -1,0 +1,72 @@
+cbm_hbi_hbi                                       25-Feb-2026 05:55:29
+Running hierarchical bayesian inference (HBI)...
+
+HBI has been initialized according to
+	priors/lap_sim_m2_m1_72.mat [for model 1]
+	priors/lap_sim_m2_m2_72.mat [for model 2]
+ 
+Number of samples: 200
+Number of models: 2
+======================================================================
+Iteration 01
+Iteration 02
+	model frequencies (percent)
+	model 1: 48.2| model 2: 51.8| 
+                                                           dL:   66.91
+                                                           dm:   48.19
+                                                           dx:    0.03
+Iteration 03
+	model frequencies (percent)
+	model 1: 48.3| model 2: 51.7| 
+                                                           dL:   20.83
+                                                           dm:    0.14
+                                                           dx:    0.02
+Iteration 04
+	model frequencies (percent)
+	model 1: 48.5| model 2: 51.5| 
+                                                           dL:   10.52
+                                                           dm:    0.13
+                                                           dx:    0.02
+Iteration 05
+	model frequencies (percent)
+	model 1: 49.3| model 2: 50.7| 
+                                                           dL:   11.54
+                                                           dm:    0.82
+                                                           dx:    0.02
+Iteration 06
+	model frequencies (percent)
+	model 1: 50.2| model 2: 49.8| 
+                                                           dL:    4.74
+                                                           dm:    0.94
+                                                           dx:    0.02
+Iteration 07
+	model frequencies (percent)
+	model 1: 51.5| model 2: 48.5| 
+                                                           dL:    4.49
+                                                           dm:    1.31
+                                                           dx:    0.01
+Iteration 08
+	model frequencies (percent)
+	model 1: 52.5| model 2: 47.5| 
+                                                           dL:    4.02
+                                                           dm:    0.96
+                                                           dx:    0.01
+Iteration 09
+	model frequencies (percent)
+	model 1: 53.2| model 2: 46.8| 
+                                                           dL:    3.97
+                                                           dm:    0.70
+                                                           dx:    0.01
+Iteration 10
+	model frequencies (percent)
+	model 1: 53.8| model 2: 46.2| 
+                                                           dL:   -0.11
+                                                           dm:    0.65
+                                                           dx:    0.01
+Iteration 11
+	model frequencies (percent)
+	model 1: 53.7| model 2: 46.3| 
+                                                           dL:    2.26
+                                                           dm:    0.10
+                                                           dx:    0.01
+                                                          Converged :]

@@ -1,0 +1,30 @@
+cbm_hbi_hbi                                       25-Feb-2026 06:38:20
+Running hierarchical bayesian inference (HBI)...
+
+HBI has been initialized according to
+	priors/lap_sim_m1_m1_89.mat [for model 1]
+	priors/lap_sim_m1_m2_89.mat [for model 2]
+ 
+Number of samples: 200
+Number of models: 2
+======================================================================
+Iteration 01
+Iteration 02
+	model frequencies (percent)
+	model 1: 50.2| model 2: 49.8| 
+                                                           dL:   71.68
+                                                           dm:   49.81
+                                                           dx:    0.02
+Iteration 03
+	model frequencies (percent)
+	model 1: 53.6| model 2: 46.4| 
+                                                           dL:   27.58
+                                                           dm:    3.38
+                                                           dx:    0.01
+Iteration 04
+	model frequencies (percent)
+	model 1: 57.2| model 2: 42.8| 
+                                                           dL:   14.54
+                                                           dm:    3.64
+                                                           dx:    0.01
+                                                          Converged :]

@@ -1,0 +1,71 @@
+cbm_hbi_hbi                                       19-Feb-2026 14:11:10
+Running hierarchical bayesian inference (HBI)...
+
+HBI has been initialized according to
+	lap_m5_oa.mat [for model 1]
+ 
+Number of samples: 196
+Number of models: 1
+======================================================================
+Iteration 01
+Iteration 02
+                                                           dL:  140.00
+                                                           dx:    0.18
+Iteration 03
+                                                           dL:   40.06
+                                                           dx:    0.10
+Iteration 04
+                                                           dL:   24.91
+                                                           dx:    0.06
+Iteration 05
+                                                           dL:   13.80
+                                                           dx:    0.05
+Iteration 06
+                                                           dL:    1.21
+                                                           dx:    0.03
+Iteration 07
+                                                           dL:    1.31
+                                                           dx:    0.03
+Iteration 08
+                                                           dL:    5.93
+                                                           dx:    0.03
+Iteration 09
+                                                           dL:    4.85
+                                                           dx:    0.02
+Iteration 10
+                                                           dL:    5.11
+                                                           dx:    0.02
+Iteration 11
+                                                           dL:    2.07
+                                                           dx:    0.01
+Iteration 12
+                                                           dL:    1.53
+                                                           dx:    0.01
+Iteration 13
+                                                           dL:    1.70
+                                                           dx:    0.02
+Iteration 14
+                                                           dL:    1.91
+                                                           dx:    0.02
+Iteration 15
+                                                           dL:    1.55
+                                                           dx:    0.02
+Iteration 16
+                                                           dL:    1.67
+                                                           dx:    0.02
+Iteration 17
+                                                           dL:    1.49
+                                                           dx:    0.01
+Iteration 18
+                                                           dL:    1.29
+                                                           dx:    0.01
+Iteration 19
+                                                           dL:    1.11
+                                                           dx:    0.01
+Iteration 20
+                                                           dL:    0.94
+                                                           dx:    0.01
+Iteration 21
+                                                           dL:    0.79
+                                                           dx:    0.01
+                                                          Converged :]

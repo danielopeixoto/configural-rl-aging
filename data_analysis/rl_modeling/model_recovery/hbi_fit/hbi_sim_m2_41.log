@@ -1,0 +1,48 @@
+cbm_hbi_hbi                                       25-Feb-2026 04:35:35
+Running hierarchical bayesian inference (HBI)...
+
+HBI has been initialized according to
+	priors/lap_sim_m2_m1_41.mat [for model 1]
+	priors/lap_sim_m2_m2_41.mat [for model 2]
+ 
+Number of samples: 200
+Number of models: 2
+======================================================================
+Iteration 01
+Iteration 02
+	model frequencies (percent)
+	model 1: 48.8| model 2: 51.2| 
+                                                           dL:   54.42
+                                                           dm:   48.76
+                                                           dx:    0.04
+Iteration 03
+	model frequencies (percent)
+	model 1: 49.2| model 2: 50.8| 
+                                                           dL:   24.17
+                                                           dm:    0.41
+                                                           dx:    0.03
+Iteration 04
+	model frequencies (percent)
+	model 1: 50.1| model 2: 49.9| 
+                                                           dL:   15.84
+                                                           dm:    0.94
+                                                           dx:    0.02
+Iteration 05
+	model frequencies (percent)
+	model 1: 51.1| model 2: 48.9| 
+                                                           dL:    8.84
+                                                           dm:    0.95
+                                                           dx:    0.02
+Iteration 06
+	model frequencies (percent)
+	model 1: 52.6| model 2: 47.4| 
+                                                           dL:    7.41
+                                                           dm:    1.59
+                                                           dx:    0.01
+Iteration 07
+	model frequencies (percent)
+	model 1: 54.5| model 2: 45.5| 
+                                                           dL:    2.12
+                                                           dm:    1.82
+                                                           dx:    0.01
+                                                          Converged :]

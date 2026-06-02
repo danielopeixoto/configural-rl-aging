@@ -1,0 +1,71 @@
+function [final_array_values_f] = model_feature_sim(parameters,subj)
+%%% Unpacking arguments
+alpha_f = parameters;
+
+%%% Unpacking data
+trial = subj.trial;
+features = subj.features;
+car = subj.car;
+
+%%% Creating arrays and indexes for values
+init_val = 0.5;
+array_values_w_f = zeros(240,3);
+array_values_w_f(1,:) = init_val;
+array_values_f = zeros(240,4);
+array_values_f(1,:) = init_val;
+final_array_values_f = zeros(240,1);
+
+%%% Calculating values
+for T=1:length(trial)
+    r_t = car(T);
+    s_t = features(T);
+    w_A_f = array_values_w_f(T,1);
+    w_B_f = array_values_w_f(T,2);
+    w_C_f = array_values_w_f(T,3);
+    v_AB_f = array_values_f(T,1);
+    v_C_f = array_values_f(T,2);
+    v_AC_f = array_values_f(T,3);
+    v_B_f = array_values_f(T,4);
+
+    switch s_t
+        case "AB+"
+            final_array_values_f(T) = v_AB_f;
+            rpe_f = r_t - v_AB_f;
+            w_A_f = w_A_f + alpha_f * rpe_f;
+            w_B_f = w_B_f + alpha_f * rpe_f;
+
+        case "C+"
+            final_array_values_f(T) = v_C_f;
+            rpe_f = r_t - v_C_f;
+            w_C_f = w_C_f + alpha_f * rpe_f;
+
+        case "AC-"
+            final_array_values_f(T) = v_AC_f;
+            rpe_f = r_t - v_AC_f;
+            w_A_f = w_A_f + alpha_f * rpe_f;
+            w_C_f = w_C_f + alpha_f * rpe_f;
+
+        case "B-"
+            final_array_values_f(T) = v_B_f;
+            rpe_f = r_t - v_B_f;
+            w_B_f = w_B_f + alpha_f * rpe_f;
+    end
+
+    v_AB_f = w_A_f + w_B_f;
+    v_C_f = w_C_f;
+    v_AC_f = w_A_f + w_C_f;
+    v_B_f = w_B_f;
+
+    array_values_w_f(T+1,1) = w_A_f;
+    array_values_w_f(T+1,2) = w_B_f;
+    array_values_w_f(T+1,3) = w_C_f;
+
+    array_values_f(T+1,1) = v_AB_f;
+    array_values_f(T+1,2) = v_C_f;
+    array_values_f(T+1,3) = v_AC_f;
+    array_values_f(T+1,4) = v_B_f;
+
+end
+
+%%% Selecting car positive trials
+final_array_values_f = final_array_values_f(car==1);
